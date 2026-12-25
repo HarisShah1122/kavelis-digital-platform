@@ -10,9 +10,9 @@ import type Mail from 'nodemailer/lib/mailer'
  *
  *   SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS   SMTP account (required)
  *   SMTP_SECURE        "true" for port 465 (implicit TLS); default: port === 465
- *   MAIL_FROM          From for client mail,  e.g. "Kavelis Solutions <info@kavelis.llc>"
+ *   MAIL_FROM          From for client mail,  e.g. "Kavelis Solutions <info@kavelisllc.com>"
  *   CAREERS_FROM       From for careers mail, e.g. "Kavelis Careers <careers@kavelis.llc>"
- *   CONTACT_INBOX      Where project enquiries are delivered (default info@kavelis.llc)
+ *   CONTACT_INBOX      Where project enquiries are delivered (default info@kavelisllc.com)
  *   CAREERS_INBOX      Where applications are delivered (default careers@kavelis.llc)
  *   SITE_URL           Public origin used in links (default https://kavelis.llc)
  */
@@ -46,12 +46,12 @@ function required(): { host: string; port: number; user: string; pass: string } 
 
 export function getMailConfig(): MailConfig {
   const env = process.env
-  const user = env.SMTP_USER ?? 'info@kavelis.llc'
+  const user = env.SMTP_USER ?? 'info@kavelisllc.com'
   const from = env.MAIL_FROM ?? `Kavelis Solutions <${user}>`
   return {
     from,
     careersFrom: env.CAREERS_FROM ?? from,
-    contactInbox: env.CONTACT_INBOX ?? 'info@kavelis.llc',
+    contactInbox: env.CONTACT_INBOX ?? 'info@kavelisllc.com',
     careersInbox: env.CAREERS_INBOX ?? 'careers@kavelis.llc',
     siteUrl: (env.SITE_URL ?? 'https://kavelis.llc').replace(/\/$/, ''),
   }

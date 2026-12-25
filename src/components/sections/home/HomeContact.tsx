@@ -9,7 +9,7 @@ import { EnquiryForm } from '@/components/forms/EnquiryForm'
 export function HomeContact() {
   const { t } = useI18n()
   const copy = t.home.contact
-  const phoneLabels = { uae: t.footer.uae, ksa: t.footer.ksa }
+  const phoneLabels = { uae: t.footer.uae, ksa: t.footer.ksa, pk: t.footer.pk, pk2: t.footer.pk }
 
   return (
     <section id="start" className="section relative overflow-hidden bg-navy-900 text-white">

@@ -13,7 +13,7 @@ const headingClass = 'font-sans text-xs font-semibold uppercase tracking-[0.18em
 
 export function Footer() {
   const { t } = useI18n()
-  const phoneLabels = { uae: t.footer.uae, ksa: t.footer.ksa }
+  const phoneLabels = { uae: t.footer.uae, ksa: t.footer.ksa, pk: t.footer.pk, pk2: t.footer.pk }
 
   const companyLinks = [
     { to: '/about', label: t.nav.about },
@@ -131,19 +131,26 @@ export function Footer() {
                   </a>
                 </li>
               ))}
-              <li>
-                <a
-                  href={siteConfig.whatsappUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="whatsapp-link group inline-flex items-center gap-2.5"
-                >
-                  <span className="whatsapp-icon flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#25D366]">
-                    <WhatsAppIcon className="h-4 w-4 fill-navy-950" />
-                  </span>
-                  <span className="text-navy-300 transition-colors group-hover:text-white">{t.footer.whatsapp}</span>
-                </a>
-              </li>
+              {siteConfig.whatsapps.map((wa) => (
+                <li key={wa.id}>
+                  <a
+                    href={wa.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="whatsapp-link group inline-flex items-start gap-2.5"
+                  >
+                    <span className="whatsapp-icon mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#25D366]">
+                      <WhatsAppIcon className="h-4 w-4 fill-navy-950" />
+                    </span>
+                    <span>
+                      <span dir="ltr" className="block font-medium text-white group-hover:text-gold-300">
+                        {wa.display}
+                      </span>
+                      <span className="block text-xs text-navy-400">{t.footer.whatsapp}</span>
+                    </span>
+                  </a>
+                </li>
+              ))}
               <li className="text-navy-400">
                 {t.footer.hiring}:{' '}
                 <a href={`mailto:${siteConfig.careersEmail}`} className="text-white hover:text-gold-300">

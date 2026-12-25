@@ -28,8 +28,8 @@ export default function About() {
         '@type': 'Organization',
         name: 'Kavelis Solutions',
         url: 'https://kavelis.llc/',
-        email: 'info@kavelis.llc',
-        telephone: ['+971507221495', '+966559645341'],
+        email: 'info@kavelisllc.com',
+        telephone: ['+971507221495', '+966559645341', '+923189049099', '+923034794273'],
         founder: {
           '@type': 'Person',
           name: 'Asad Ullah Khan',

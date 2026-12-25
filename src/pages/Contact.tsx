@@ -71,7 +71,7 @@ export default function Contact() {
     setSearchParams(next, { replace: true })
   }
 
-  const phoneLabels = { uae: t.footer.uae, ksa: t.footer.ksa }
+  const phoneLabels = { uae: t.footer.uae, ksa: t.footer.ksa, pk: t.footer.pk, pk2: t.footer.pk }
 
   return (
     <>
@@ -133,15 +133,21 @@ export default function Contact() {
 
               <div className="card p-6">
                 <h2 className="text-base font-semibold text-navy-950">{copy.whatsappTitle}</h2>
-                <a
-                  href={siteConfig.whatsappUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-3 inline-flex items-center gap-2 text-sm font-medium text-gold-700 hover:text-gold-800"
-                >
-                  {copy.whatsappLink}
-                  <ArrowUpRight aria-hidden="true" className="h-4 w-4 rtl:-scale-x-100" />
-                </a>
+                <p className="mt-3 text-sm font-medium text-gold-700">{copy.whatsappLink}</p>
+                <div className="mt-2 flex flex-col gap-2">
+                  {siteConfig.whatsapps.map((wa) => (
+                    <a
+                      key={wa.id}
+                      href={wa.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 text-sm font-medium text-gold-700 hover:text-gold-800"
+                    >
+                      <span dir="ltr">{wa.display}</span>
+                      <ArrowUpRight aria-hidden="true" className="h-4 w-4 rtl:-scale-x-100" />
+                    </a>
+                  ))}
+                </div>
                 <p className="mt-3 text-sm leading-relaxed text-charcoal-600">{copy.whatsappBody}</p>
               </div>
 

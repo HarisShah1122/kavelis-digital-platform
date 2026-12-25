@@ -20,16 +20,23 @@ export const siteConfig = {
   /** Production origin. Used for canonical URLs, Open Graph tags, and the sitemap. */
   url: import.meta.env.VITE_SITE_URL ?? 'https://kavelis.llc',
   /** Verified public business email — used for project inquiries. */
-  businessEmail: 'info@kavelis.llc',
+  businessEmail: 'info@kavelisllc.com',
   /** Verified recruitment email — used on the Careers page only. */
   careersEmail: 'careers@kavelis.llc',
   /** Existing verified WhatsApp contact. */
   whatsappUrl: 'https://wa.me/923135002818',
   whatsappLabel: '+92 313 5002818',
+  /** Verified WhatsApp contacts. */
+  whatsapps: [
+    { id: 'main', url: 'https://wa.me/923135002818', display: '+92 313 5002818' },
+    { id: 'pk', url: 'https://wa.me/923189049099', display: '+92 318 9049099' },
+  ],
   /** Verified business phone numbers. `display` is rendered LTR in both languages. */
   phones: [
     { id: 'uae', tel: '+971507221495', display: '+971 50 722 1495' },
     { id: 'ksa', tel: '+966559645341', display: '+966 55 964 5341' },
+    { id: 'pk', tel: '+923189049099', display: '+92 318 9049099' },
+    { id: 'pk2', tel: '+923034794273', display: '+92 303 479 4273' },
   ],
   /**
    * POST endpoint for project enquiries: Formspree, or "/api/contact" for the

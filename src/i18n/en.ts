@@ -148,6 +148,7 @@ export const en = {
     whatsapp: 'Message us on WhatsApp',
     uae: 'United Arab Emirates',
     ksa: 'Saudi Arabia',
+    pk: 'Pakistan',
     rights: 'All rights reserved.',
   },
 
@@ -496,7 +497,7 @@ export const en = {
         {
           question: 'How can a business request a consultation?',
           answer:
-            'Send an enquiry through the form below or the contact page, email info@kavelis.llc, or call or message us on our UAE or Saudi Arabia numbers. We reply with clarifying questions and a recommended next step.',
+            'Send an enquiry through the form below or the contact page, email info@kavelisllc.com, or call or message us on our UAE, Saudi Arabia, or Pakistan numbers. We reply with clarifying questions and a recommended next step.',
         },
       ],
     },
@@ -551,11 +552,11 @@ export const en = {
       },
       error: {
         title: 'Something went wrong',
-        body: 'Your enquiry could not be sent. Please try again, or email info@kavelis.llc directly.',
+        body: 'Your enquiry could not be sent. Please try again, or email info@kavelisllc.com directly.',
       },
       unconfigured: {
         title: 'Form delivery is not connected',
-        body: 'This deployment has no submission endpoint configured, so nothing was sent. Please email info@kavelis.llc directly.',
+        body: 'This deployment has no submission endpoint configured, so nothing was sent. Please email info@kavelisllc.com directly.',
       },
     },
     selection: 'Your selection',
@@ -569,7 +570,7 @@ export const en = {
   contactPage: {
     seoTitle: 'Contact',
     seoDescription:
-      'Discuss custom software, automation, dashboards, or e-commerce with Kavelis Solutions. Email info@kavelis.llc or call our UAE and Saudi Arabia numbers.',
+      'Discuss custom software, automation, dashboards, or e-commerce with Kavelis Solutions. Email info@kavelisllc.com or call our UAE, Saudi Arabia, and Pakistan numbers.',
     eyebrow: 'Contact',
     title: 'Tell us what you want to build',
     description:

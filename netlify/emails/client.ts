@@ -24,7 +24,7 @@ export interface RenderedEmail {
   text: string
 }
 
-const PHONES = 'UAE +971 50 722 1495 · KSA +966 55 964 5341'
+const PHONES = 'UAE +971 50 722 1495 · KSA +966 55 964 5341 · PK +92 318 9049099 · PK +92 303 479 4273'
 
 const copy = {
   en: {
@@ -44,7 +44,7 @@ const copy = {
     ] as Array<[string, string]>,
     replyHint: 'Want to add files or more context? Simply reply to this email.',
     cta: 'See our work',
-    signatureAlt: 'Kavelis Solutions — info@kavelis.llc — kavelis.llc',
+    signatureAlt: 'Kavelis Solutions — info@kavelisllc.com — kavelis.llc',
     footer: `You are receiving this email because you sent an enquiry through kavelis.llc.<br>${PHONES}`,
   },
   ar: {
@@ -64,7 +64,7 @@ const copy = {
     ] as Array<[string, string]>,
     replyHint: 'تريد إضافة ملفات أو مزيد من التفاصيل؟ ما عليك سوى الرد على هذه الرسالة.',
     cta: 'شاهد أعمالنا',
-    signatureAlt: 'Kavelis Solutions — info@kavelis.llc — kavelis.llc',
+    signatureAlt: 'Kavelis Solutions — info@kavelisllc.com — kavelis.llc',
     footer: `تصلك هذه الرسالة لأنك أرسلت استفسارًا عبر kavelis.llc.<br><span dir="ltr">${PHONES}</span>`,
   },
 }
@@ -126,7 +126,7 @@ export function clientConfirmation(data: ContactSubmission, ctx: TemplateContext
       '',
       t.replyHint,
       '',
-      'Kavelis Solutions — info@kavelis.llc — https://kavelis.llc',
+      'Kavelis Solutions — info@kavelisllc.com — https://kavelis.llc',
       PHONES,
     ]),
   }
