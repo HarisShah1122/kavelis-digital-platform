@@ -4,12 +4,13 @@ import { siteConfig } from '@/lib/site'
 import { Container } from '@/components/ui/Section'
 import { Reveal } from '@/components/ui/Reveal'
 import { EnquiryForm } from '@/components/forms/EnquiryForm'
+import { WhatsAppIcon } from '@/components/ui/WhatsAppIcon'
 
 /** Section 14 — closing conversion section with the live enquiry form. */
 export function HomeContact() {
   const { t } = useI18n()
   const copy = t.home.contact
-  const phoneLabels = { uae: t.footer.uae, ksa: t.footer.ksa, pk: t.footer.pk, pk2: t.footer.pk }
+  const phoneLabels = { uae: t.footer.uae, ksa: t.footer.ksa }
 
   return (
     <section id="start" className="section relative overflow-hidden bg-navy-900 text-white">
@@ -51,6 +52,21 @@ export function HomeContact() {
                           {phone.display}
                         </span>
                         <span className="block text-xs text-navy-300">{phoneLabels[phone.id]}</span>
+                      </span>
+                    </a>
+                  </li>
+                ))}
+                {siteConfig.whatsapps.map((wa) => (
+                  <li key={wa.id}>
+                    <a href={wa.url} target="_blank" rel="noopener noreferrer" className="group inline-flex items-center gap-3">
+                      <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[#25D366]">
+                        <WhatsAppIcon className="h-5 w-5 fill-navy-950" />
+                      </span>
+                      <span>
+                        <span dir="ltr" className="link-underline block text-lg font-semibold text-white">
+                          {wa.display}
+                        </span>
+                        <span className="block text-xs text-navy-300">{t.footer[wa.labelKey]}</span>
                       </span>
                     </a>
                   </li>

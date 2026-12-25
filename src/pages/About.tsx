@@ -29,7 +29,7 @@ export default function About() {
         name: 'Kavelis Solutions',
         url: 'https://kavelis.llc/',
         email: 'info@kavelisllc.com',
-        telephone: ['+971507221495', '+966559645341', '+923189049099', '+923034794273'],
+        telephone: ['+971507221495', '+966559645341', '+923189049099'],
         founder: {
           '@type': 'Person',
           name: 'Asad Ullah Khan',

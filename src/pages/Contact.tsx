@@ -71,7 +71,7 @@ export default function Contact() {
     setSearchParams(next, { replace: true })
   }
 
-  const phoneLabels = { uae: t.footer.uae, ksa: t.footer.ksa, pk: t.footer.pk, pk2: t.footer.pk }
+  const phoneLabels = { uae: t.footer.uae, ksa: t.footer.ksa }
 
   return (
     <>
@@ -141,10 +141,15 @@ export default function Contact() {
                       href={wa.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 text-sm font-medium text-gold-700 hover:text-gold-800"
+                      className="inline-flex items-start gap-2 text-sm font-medium text-gold-700 hover:text-gold-800"
                     >
-                      <span dir="ltr">{wa.display}</span>
-                      <ArrowUpRight aria-hidden="true" className="h-4 w-4 rtl:-scale-x-100" />
+                      <span>
+                        <span dir="ltr" className="block font-semibold">
+                          {wa.display}
+                        </span>
+                        <span className="block text-xs text-charcoal-500">{t.footer[wa.labelKey]}</span>
+                      </span>
+                      <ArrowUpRight aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 rtl:-scale-x-100" />
                     </a>
                   ))}
                 </div>

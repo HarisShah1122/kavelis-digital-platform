@@ -24,7 +24,7 @@ export interface RenderedEmail {
   text: string
 }
 
-const PHONES = 'UAE +971 50 722 1495 · KSA +966 55 964 5341 · PK +92 318 9049099 · PK +92 303 479 4273'
+const PHONES = 'UAE +971 50 722 1495 · KSA +966 55 964 5341 · WhatsApp +92 318 9049099 · WhatsApp +92 313 5002818'
 
 const copy = {
   en: {

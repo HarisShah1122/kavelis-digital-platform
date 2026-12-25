@@ -497,7 +497,7 @@ export const en = {
         {
           question: 'How can a business request a consultation?',
           answer:
-            'Send an enquiry through the form below or the contact page, email info@kavelisllc.com, or call or message us on our UAE, Saudi Arabia, or Pakistan numbers. We reply with clarifying questions and a recommended next step.',
+            'Send an enquiry through the form below or the contact page, email info@kavelisllc.com, call our UAE or Saudi Arabia numbers, or message us on WhatsApp. We reply with clarifying questions and a recommended next step.',
         },
       ],
     },
@@ -570,7 +570,7 @@ export const en = {
   contactPage: {
     seoTitle: 'Contact',
     seoDescription:
-      'Discuss custom software, automation, dashboards, or e-commerce with Kavelis Solutions. Email info@kavelisllc.com or call our UAE, Saudi Arabia, and Pakistan numbers.',
+      'Discuss custom software, automation, dashboards, or e-commerce with Kavelis Solutions. Email info@kavelisllc.com, call our UAE and Saudi Arabia numbers, or message us on WhatsApp.',
     eyebrow: 'Contact',
     title: 'Tell us what you want to build',
     description:
